@@ -28,4 +28,4 @@ The string is not a palindrome.
 ~~~
 
 ## Result
-The string is not a palindrome.
+The Python program to check whether the string "google" is a palindrome using slicing ([::-1]) has been executed successfully, and the expected output was obtained.
